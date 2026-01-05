@@ -17,7 +17,7 @@ Yeh tool **high-speed forwarding** + **deep bypass logic** dono ko intelligently
 
 ## 🖥️ ꜱᴄʀᴇᴇɴꜱʜᴏᴛ (ʀᴇᴀʟ ᴛᴇʀᴍɪɴᴀʟ ᴠɪᴇᴡ)
 
-![MOKIT Preview](preview.png)
+![MOKIT Preview](screenshots/preview.png)
 
 > ⓘ Ye wahi cyber-style terminal interface hai jo tool run karte waqt dikhta hai
 
