@@ -9,7 +9,7 @@
 
 > Real terminal preview of the tool (cyber-style UI)
 
-![MOHIT Tool Preview](screenshots/preview.png)
+![MOHIT Tool Preview](preview.png)
 
 📌 _Replace this image with the screenshot shown above_
 
